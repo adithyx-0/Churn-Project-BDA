@@ -1,0 +1,9 @@
+tenure_group,Churn,count
+0-12 months,No,1149
+0-12 months,Yes,1037
+13-24 months,No,730
+13-24 months,Yes,294
+25-48 months,No,1269
+25-48 months,Yes,325
+49-72 months,No,2026
+49-72 months,Yes,213

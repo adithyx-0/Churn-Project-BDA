@@ -1,0 +1,7 @@
+InternetService,Churn,count
+DSL,No,1962
+DSL,Yes,459
+Fiber optic,No,1799
+Fiber optic,Yes,1297
+No,No,1413
+No,Yes,113

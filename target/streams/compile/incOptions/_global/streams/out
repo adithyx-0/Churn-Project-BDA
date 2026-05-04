@@ -1,0 +1,2 @@
+[debug] Created transactional ClassFileManager with tempDir = /home/adithyx/churn_project_scala/target/scala-2.13/classes.bak
+[debug] Removing the temporary directory used for backing up class files: /home/adithyx/churn_project_scala/target/scala-2.13/classes.bak

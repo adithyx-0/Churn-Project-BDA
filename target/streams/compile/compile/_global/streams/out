@@ -1,0 +1,5 @@
+[0m[[0m[31merror[0m] [0m[0m/home/adithyx/churn_project_scala/src/main/scala/churn/ChurnPipeline.scala:116:8: value toDF is not a member of Array[(String, Double)][0m
+[0m[[0m[31merror[0m] [0m[0mpossible cause: maybe a semicolon is missing before `value toDF`?[0m
+[0m[[0m[31merror[0m] [0m[0m      .toDF("Feature", "Importance")[0m
+[0m[[0m[31merror[0m] [0m[0m       ^[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

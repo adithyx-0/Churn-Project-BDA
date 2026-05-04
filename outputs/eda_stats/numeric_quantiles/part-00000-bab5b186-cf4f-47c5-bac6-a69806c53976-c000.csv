@@ -1,0 +1,4 @@
+column,min,q25,median,q75,max
+tenure,0.0,9.0,29.0,55.0,72.0
+MonthlyCharges,18.25,36.25,70.25,89.55,118.75
+TotalCharges,18.8,413.65,1384.75,3673.6,8684.8
